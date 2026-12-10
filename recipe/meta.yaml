@@ -1,13 +1,13 @@
 {% set name = "pyMapVBVD" %}
-{% set version = "0.7.1" %}
+{% set version = "0.7.2" %}
 
 package:
   name: {{ name|lower }}
   version: {{ version }}
 
 source:
-  url: https://files.pythonhosted.org/packages/f4/1e/7d486300647b8e07da219ee8c0ae949be091d840bde9f1b0e9f503f39ed0/pymapvbvd-{{ version }}.tar.gz
-  sha256: 4a5b436bb8c60781fdae5e7529179b5846ab7519297ecd2242481c52fb1d8446
+  url: https://files.pythonhosted.org/packages/47/ad/ca4904c2b8285028bbf1f9dd80aa5e39470ee4ec4a2e4ad3edf39c5af4ee/pymapvbvd-{{ version }}.tar.gz
+  sha256: 4047ca858e4e963ed62cd421e5342815b2a9efa7642bdc60105f371bc1894546
 
 build:
   noarch: python
